@@ -93,11 +93,11 @@ body {
     flex: 1;
     min-width: 300px;
     text-align: center;
+    max-width: 400px;
 }
 
 .about-photo img {
     max-width: 100%;
-    border-radius: 50%;
     box-shadow: 0 10px 30px rgba(0,0,0,0.2);
     border: 5px solid white;
     transition: transform 0.3s ease;
@@ -108,8 +108,10 @@ body {
 }
 
 /* Хронология (Timeline) */
-.timeline {
+.timeline_section {
     background-color: #ecf0f1;
+    padding-top: 80px;
+     padding-bottom: 80px;
 }
 
 .timeline-items {
@@ -158,6 +160,11 @@ body {
 }
 
 /* Сетка интересов (Interests) */
+.interests_section{
+     padding-top: 80px;
+     padding-bottom: 80px;
+}
+
 .interests-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -212,4 +219,32 @@ body {
 .footer a:hover {
     color: white;
     text-decoration: underline;
+}
+
+.header_nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+
+a:hover {
+    color: rgb(66, 199, 110);
+    text-decoration: solid;
+    border-bottom: 1px solid rgb(66, 199, 110);
 }
